@@ -150,8 +150,8 @@ Ver [comandos.md](comandos.md) para uma lista completa de comandos úteis.
 
 ## 👨‍💻 Autores
 
-Trabalho desenvolvido como atividade de Grafos - 8º Semestre, Unifor.
+Nathan Linhares Dias Malheiros | Ana Julia | Marcos Vinícius dos Santos e Silva - Unifor
 
-## 📄 Licença
+## Link do Vídeo de Apresentação
 
-Projeto acadêmico - Unifor 2026
+https://youtu.be/Y1BmKlsNuOw
